@@ -6,6 +6,12 @@ public class Nadir : MonoBehaviour
     private Rigidbody2D rb;
     [SerializeField] private float JumpForce = 8f;
 
+    // Variables para fijar limites
+    [SerializeField] private float leftLimit;
+    [SerializeField] private float rightLimit;
+    [SerializeField] private float bottomLimit;
+    [SerializeField] private float topLimit;
+
 
     void Start()
     {
@@ -13,15 +19,34 @@ public class Nadir : MonoBehaviour
     }
 
 
+    // Lee el teclado en cada frame: mueve a Nadir en X y lo hace saltar si esta en el suelo.
     void Update()
     {
+        // -1 si vas a la izquierda, 1 a la derecha, 0 si no tocas nada
         float horizontal = Input.GetAxis("Horizontal");
 
-
+        // Lo desplaza en X. deltaTime hace que la velocidad no dependa de los FPS
         rb.transform.Translate(new Vector2(horizontal, 0) * Time.deltaTime * speed);
+
+        // Salta solo si apretas espacio Y ademas esta pisando el suelo
         if (Input.GetKeyDown(KeyCode.Space) && GroundCollider.isGrounded == true)
         {
+            // Empujon instantaneo hacia arriba
             rb.AddForce(new Vector2(0, JumpForce), ForceMode2D.Impulse);
+        }
+    }
+
+    // Corre junto con las fisicas: encierra a Nadir dentro del area permitida
+    private void FixedUpdate()
+    {
+        // Mathf.Clamp recorta el valor: si X o Y se pasan de los limites, devuelve el limite
+        Vector3 limitado = new Vector3(Mathf.Clamp(transform.position.x, leftLimit, rightLimit), Mathf.Clamp(transform.position.y, bottomLimit, topLimit), transform.position.z);
+
+        // Solo lo reubica si de verdad se salio. Si ya esta adentro no lo toca,
+        // porque escribirle la posicion todos los frames le rompe la gravedad
+        if (transform.position != limitado)
+        {
+            rb.transform.position = limitado;
         }
     }
 }
