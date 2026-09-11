@@ -1,6 +1,4 @@
 using UnityEngine;
-using static UnityEditor.Searcher.SearcherWindow.Alignment;
-
 public class Nadir : MonoBehaviour
 {
     private float speed = 8f;
