@@ -2439,6 +2439,7 @@ GameObject:
   - component: {fileID: 1366093798}
   - component: {fileID: 1366093797}
   - component: {fileID: 1366093796}
+  - component: {fileID: 1366093801}
   m_Layer: 0
   m_Name: Nadir
   m_TagString: Untagged
@@ -2458,7 +2459,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4e3884fa23186aa4d85746b8a3b40e17, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Nadir
-  JumpForce: 8
+  JumpForce: 7
   leftLimit: -11.5
   rightLimit: 11.5
   bottomLimit: -5.5
@@ -2524,8 +2525,8 @@ CapsuleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.0077715768, y: -0.0010599516}
-  m_Size: {x: 0.1865888, y: 0.47939828}
+  m_Offset: {x: -0.0013277114, y: 0.008897852}
+  m_Size: {x: 0.19947647, y: 0.36453325}
   m_Direction: 0
 --- !u!212 &1366093799
 SpriteRenderer:
@@ -2576,9 +2577,9 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 1
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 8379811097228679920, guid: 49d40247e2438c244b3d02fe57fdeb25, type: 3}
+  m_Sprite: {fileID: 2652600054100399012, guid: 94611f0bc835a204fb883bf5d8cea7c4, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_FlipX: 0
+  m_FlipX: 1
   m_FlipY: 0
   m_DrawMode: 0
   m_Size: {x: 1, y: 2}
@@ -2596,13 +2597,35 @@ Transform:
   m_GameObject: {fileID: 1366093795}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -8.7326, y: -3.2936, z: 0}
+  m_LocalPosition: {x: -8.694, y: -3.477, z: 0}
   m_LocalScale: {x: 2.7692554, y: 3.0069697, z: 5.7120333}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1362454784}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!95 &1366093801
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1366093795}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 029d1c11f93df79409115c48edf5f15a, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &1385560463
 GameObject:
   m_ObjectHideFlags: 0

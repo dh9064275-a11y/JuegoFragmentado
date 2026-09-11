@@ -1,10 +1,14 @@
 using UnityEngine;
+using static UnityEditor.Searcher.SearcherWindow.Alignment;
 
 public class Nadir : MonoBehaviour
 {
     private float speed = 8f;
     private Rigidbody2D rb;
+    private float horizontal;
     [SerializeField] private float JumpForce = 8f;
+    private Animator animator; // Agregamos variable Animator
+    private SpriteRenderer renderer;
 
     // Variables para fijar limites
     [SerializeField] private float leftLimit;
@@ -16,6 +20,8 @@ public class Nadir : MonoBehaviour
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
+        animator = GetComponent <Animator>();
+        renderer = GetComponent<SpriteRenderer>();
     }
 
 
@@ -23,7 +29,7 @@ public class Nadir : MonoBehaviour
     void Update()
     {
         // -1 si vas a la izquierda, 1 a la derecha, 0 si no tocas nada
-        float horizontal = Input.GetAxis("Horizontal");
+        horizontal = Input.GetAxis("Horizontal");
 
         // Lo desplaza en X. deltaTime hace que la velocidad no dependa de los FPS
         rb.transform.Translate(new Vector2(horizontal, 0) * Time.deltaTime * speed);
@@ -34,7 +40,25 @@ public class Nadir : MonoBehaviour
             // Empujon instantaneo hacia arriba
             rb.AddForce(new Vector2(0, JumpForce), ForceMode2D.Impulse);
         }
+
+        animator.SetFloat("MovX", Mathf.Abs(horizontal));
+        animator.SetBool("IsGrounded", GroundCollider.isGrounded);
+
+        Flip();
+
     }
+    private void Flip()
+    {
+        if (horizontal < 0)
+        {
+            renderer.flipX = true;
+        }
+        else if (horizontal > 0)
+        {
+            renderer.flipX = false;
+        }
+    }
+
 
     // Corre junto con las fisicas: encierra a Nadir dentro del area permitida
     private void FixedUpdate()
