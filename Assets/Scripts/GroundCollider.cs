@@ -8,7 +8,7 @@ public class GroundCollider : MonoBehaviour
 
     void Start()
     {
-        isGrounded = false;
+        isGrounded = true;
     }
 
 
