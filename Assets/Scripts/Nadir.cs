@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 public class Nadir : MonoBehaviour
 {
     private float speed = 8f;
@@ -69,6 +70,18 @@ public class Nadir : MonoBehaviour
         if (transform.position != limitado)
         {
             rb.transform.position = limitado;
+        }
+    }
+
+
+    // Se ejecuta cuando Nadir Entra en un collider marcado como trigger
+    void OnTriggerEnter2D(Collider2D other)
+    {
+        // Reacciones si lo que toco tiene el tag Muerte
+        if (other.gameObject.tag == "Muerte")
+        {
+            // Recarga la escena que esta abierta
+            SceneManager.LoadScene(SceneManager.GetActiveScene().name);
         }
     }
 }
