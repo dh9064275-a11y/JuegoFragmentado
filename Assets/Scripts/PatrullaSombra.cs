@@ -51,6 +51,21 @@ public class PatrullaSombra : MonoBehaviour
         {
             float dirX = playerTransform.position.x - transform.position.x;
             direccionMovimiento = new Vector2(Mathf.Sign(dirX), 0);
+
+            // Determinamos cuál punto está más a la izquierda y cuál a la derecha
+            float limiteIzquierdo = Mathf.Min(pointA.transform.position.x, pointB.transform.position.x);
+            float limiteDerecho = Mathf.Max(pointA.transform.position.x, pointB.transform.position.x);
+
+            // Si el enemigo está en el borde izquierdo e intenta ir más a la izquierda, lo frenamos
+            if (transform.position.x <= limiteIzquierdo && direccionMovimiento.x < 0)
+            {
+                direccionMovimiento = Vector2.zero;
+            }
+            // Si está en el borde derecho e intenta ir más a la derecha, lo frenamos
+            else if (transform.position.x >= limiteDerecho && direccionMovimiento.x > 0)
+            {
+                direccionMovimiento = Vector2.zero;
+            }
         }
         else
         {

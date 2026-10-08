@@ -2660,6 +2660,7 @@ GameObject:
   - component: {fileID: 478784193}
   - component: {fileID: 478784192}
   - component: {fileID: 478784197}
+  - component: {fileID: 478784198}
   m_Layer: 0
   m_Name: Sombra
   m_TagString: Untagged
@@ -2916,6 +2917,19 @@ MonoBehaviour:
   chaseDistance: 3
   distanciaAlJugador: 3
   stopChaseDistance: 4
+--- !u!114 &478784198
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 478784191}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 427fc09723035dc40b67e37d04c38fe6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::substractPoints
+  pointsToSubstract: 20
 --- !u!1 &497297593
 GameObject:
   m_ObjectHideFlags: 0
@@ -8573,7 +8587,7 @@ Transform:
   m_GameObject: {fileID: 1707893836}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.148, y: 0.132, z: 0}
+  m_LocalPosition: {x: -0.512, y: 0.119, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -8613,8 +8627,8 @@ CircleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0.008241476}
-  m_Radius: 0.12363622
+  m_Offset: {x: 0.3910314, y: 0.08078261}
+  m_Radius: 0.12726094
 --- !u!1 &1742724031
 GameObject:
   m_ObjectHideFlags: 0
@@ -11385,6 +11399,7 @@ SceneRoots:
   - {fileID: 1007982484}
   - {fileID: 1470699053}
   - {fileID: 1366093800}
+  - {fileID: 478784196}
   - {fileID: 1605717961}
   - {fileID: 1833502046}
   - {fileID: 1046565569}
@@ -11396,7 +11411,6 @@ SceneRoots:
   - {fileID: 1906405876}
   - {fileID: 295781639}
   - {fileID: 247916051}
-  - {fileID: 478784196}
   - {fileID: 1703654405}
   - {fileID: 1595970626}
   - {fileID: 1028426595}
