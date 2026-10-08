@@ -3937,12 +3937,12 @@ CircleCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
-  m_Radius: 0.11
+  m_Offset: {x: 0, y: 0.0012358255}
+  m_Radius: 0.14220724
 --- !u!114 &752803524
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4025,8 +4025,8 @@ Transform:
   m_GameObject: {fileID: 752803522}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 22.49, y: 6.5, z: 0}
-  m_LocalScale: {x: 6.9500265, y: 7.124548, z: 1}
+  m_LocalPosition: {x: 22.4865, y: 6.5085, z: 0}
+  m_LocalScale: {x: 4.1737456, y: 4.14822, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
