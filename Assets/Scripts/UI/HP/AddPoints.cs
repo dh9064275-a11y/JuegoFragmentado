@@ -14,6 +14,10 @@ public class AddPoints : MonoBehaviour
             //particles.Play();
             PointSytem.Instance.AddingPoints(pointsToAdd);
             other.gameObject.GetComponent<HP>().GainHealth(20);
+
+            // Sonido de recuperar vida
+            SoundManager.instance.PlaySFX(SoundManager.instance.heal);
+            
             Destroy(gameObject);
         }
     }

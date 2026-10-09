@@ -7,6 +7,7 @@ public class EnemyHeadCollider : MonoBehaviour
         if (other.CompareTag("Enemy Weak Point"))
         {
             Destroy(other.transform.parent.gameObject);
+            SoundManager.instance.PlaySFX(SoundManager.instance.enemyDeath);
         }
     }
 }

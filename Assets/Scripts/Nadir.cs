@@ -38,6 +38,9 @@ public class Nadir : MonoBehaviour
         {
             // Empujon instantaneo hacia arriba
             rb.AddForce(new Vector2(0, JumpForce), ForceMode2D.Impulse);
+
+            // Sonido del salto
+            SoundManager.instance.PlaySFX(SoundManager.instance.jump);
         }
 
         animator.SetFloat("MovX", Mathf.Abs(horizontal));

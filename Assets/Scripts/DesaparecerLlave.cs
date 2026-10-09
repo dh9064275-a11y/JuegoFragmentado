@@ -8,6 +8,10 @@ public class Llave : MonoBehaviour
     {
         if (collision.CompareTag("Player")) //Ocurre unicamente si el personaje es quien toca el objeto trigger.
         {
+
+            // Sonido de agarrar la llave
+            SoundManager.instance.PlaySFX(SoundManager.instance.key);
+
             if (puerta != null) //Previene que se genere un error si no se asigna el objeto puerta.
             {
                 puerta.SetActive(false); //Si hay objeto puerta asignado, se desactiva.

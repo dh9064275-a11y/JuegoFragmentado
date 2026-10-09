@@ -13,6 +13,7 @@ public class substractPoints : MonoBehaviour
         {
             PointSytem.Instance.SubstractingPoints(pointsToSubstract); // Si colisiona, le resta los puntos según la función "SubstractingPoints" de la clase "PointSystem". Le va a restar según la cantidad que indicamos en la variable arriba mencionada.
             other.gameObject.GetComponent<HP>().TakeDamage(20); // Va a llamar al componente del objeto con el que colisiona, es decir, el Player. El componente al que llama es el script "HP", donde tenemos el método de recibir daño.
+            SoundManager.instance.PlaySFX(SoundManager.instance.hurt);
 
             // Empuje: calculamos la direccion que va del enemigo hacia el player
             Rigidbody2D rbPlayer = other.gameObject.GetComponent<Rigidbody2D>();
