@@ -2,7 +2,7 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 public class Nadir : MonoBehaviour
 {
-    private float speed = 8f;
+    [SerializeField] private float speed = 8f;
     private Rigidbody2D rb;
     private float horizontal;
     [SerializeField] private float JumpForce = 8f;

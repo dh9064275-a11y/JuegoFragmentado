@@ -4526,7 +4526,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4e3884fa23186aa4d85746b8a3b40e17, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Nadir
-  JumpForce: 5
+  speed: 6
+  JumpForce: 8.7
   leftLimit: -11.5
   rightLimit: 11.5
   bottomLimit: -20
@@ -4546,7 +4547,7 @@ Rigidbody2D:
   m_Mass: 1
   m_LinearDamping: 0
   m_AngularDamping: 0.05
-  m_GravityScale: 1
+  m_GravityScale: 3
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
