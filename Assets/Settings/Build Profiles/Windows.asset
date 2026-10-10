@@ -20,8 +20,14 @@ MonoBehaviour:
     rid: 943683750674038856
   m_ActivePlatformGuid: 
   m_AdditionalPlatformBuildSettings: []
-  m_OverrideGlobalSceneList: 0
-  m_Scenes: []
+  m_OverrideGlobalSceneList: 1
+  m_Scenes:
+  - m_enabled: 1
+    m_path: Assets/Scenes/Fragmentado Nivel 1.unity
+    m_guid: 86f868f45baadea46a1f83fc25addaf2
+  - m_enabled: 1
+    m_path: Assets/Scenes/NivelRecuerdos.unity
+    m_guid: ae402899120d5494f9a5cf3ae8fe3591
   m_HasScriptingDefines: 0
   m_ScriptingDefines: []
   m_PlayerSettingsYaml:

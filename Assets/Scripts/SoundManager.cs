@@ -9,7 +9,6 @@ public class SoundManager : MonoBehaviour
     //El static permite referenciar a la misma clase, en este caso SoundManager
 
     [Header("Audio Source")]
-    [SerializeField] AudioSource musicSrc;
     [SerializeField] AudioSource sfxSrc;
 
     [Header("Audio Clips")]
@@ -32,12 +31,6 @@ public class SoundManager : MonoBehaviour
         {
             Destroy(gameObject);
         }
-    }
-
-    void Start()
-    {
-        musicSrc.clip = music;
-        musicSrc.Play();
     }
 
     public void PlaySFX(AudioClip clip)
