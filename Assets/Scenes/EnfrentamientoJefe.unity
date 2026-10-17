@@ -1037,7 +1037,7 @@ Transform:
   m_GameObject: {fileID: 845449234}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 5, y: 7, z: 0}
+  m_LocalPosition: {x: 20, y: 9, z: 0}
   m_LocalScale: {x: 3.1904, y: 2.5164, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1390,12 +1390,12 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CamSmoothBounds
   target: {fileID: 1556113482}
-  smooth: 0.1
+  smooth: 0.5
   offset: {x: 0, y: 0, z: -10}
   leftLimit: -4
   rightLimit: 31
-  bottomLimit: 0
-  topLimit: 3
+  bottomLimit: -14
+  topLimit: 12
 --- !u!114 &1539052473
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1483,7 +1483,7 @@ Camera:
   far clip plane: 1000
   field of view: 60
   orthographic: 1
-  orthographic size: 7
+  orthographic size: 5
   m_Depth: -1
   m_CullingMask:
     serializedVersion: 2
@@ -1508,7 +1508,7 @@ Transform:
   m_GameObject: {fileID: 1539052471}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -10}
+  m_LocalPosition: {x: -5, y: 8, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1737,7 +1737,7 @@ Transform:
   m_GameObject: {fileID: 1556113474}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -8.45, y: -3.87, z: 0}
+  m_LocalPosition: {x: -14, y: 7, z: 0}
   m_LocalScale: {x: 3.5047696, y: 3.8056207, z: 7.2291493}
   m_ConstrainProportionsScale: 0
   m_Children:
