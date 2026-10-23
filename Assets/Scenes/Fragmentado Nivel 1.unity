@@ -7253,7 +7253,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 67bf2d9ddc1ef6c42874f160643083a9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CambiarEscena
-  numeroEscena: 1
+  numeroEscena: 2
 --- !u!61 &1121696662
 BoxCollider2D:
   m_ObjectHideFlags: 0

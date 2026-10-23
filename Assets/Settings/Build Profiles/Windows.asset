@@ -23,6 +23,9 @@ MonoBehaviour:
   m_OverrideGlobalSceneList: 1
   m_Scenes:
   - m_enabled: 1
+    m_path: Assets/Scenes/MainMenu.unity
+    m_guid: a14c662efe4e46a4baaf8604c946841e
+  - m_enabled: 1
     m_path: Assets/Scenes/Fragmentado Nivel 1.unity
     m_guid: 86f868f45baadea46a1f83fc25addaf2
   - m_enabled: 1
