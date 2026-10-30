@@ -7,24 +7,32 @@ public class AIChase : MonoBehaviour
 {
     public GameObject target;
     [SerializeField] private float speed;
+
     private Rigidbody2D rb;
+    private SpriteRenderer spriteRenderer;
 
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
+        spriteRenderer = GetComponent<SpriteRenderer>();
     }
 
     void FixedUpdate()
     {
         if (target == null) return;
 
-        // Calculamos la dirección exacta hacia el jugador (X e Y)
         Vector2 direction = target.transform.position - transform.position;
-
-        // Normalizamos para que la velocidad sea constante en cualquier dirección
         direction.Normalize();
 
-        // Aplicamos la velocidad física para que vuele hacia el objetivo
-        rb.linearVelocity = direction * speed;
+        rb.AddForce(direction * speed * 10f);
+
+      
+        if (rb.linearVelocity.magnitude > speed)
+        {
+            rb.linearVelocity = rb.linearVelocity.normalized * speed;
+        }
+
+        if (direction.x > 0) spriteRenderer.flipX = true;
+        else if (direction.x < 0) spriteRenderer.flipX = false;
     }
 }
