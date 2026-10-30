@@ -31,6 +31,12 @@ MonoBehaviour:
   - m_enabled: 1
     m_path: Assets/Scenes/NivelRecuerdos.unity
     m_guid: ae402899120d5494f9a5cf3ae8fe3591
+  - m_enabled: 1
+    m_path: Assets/Scenes/EnfrentamientoJefe.unity
+    m_guid: 07c26bc59313bf3478d6be5081841c5d
+  - m_enabled: 1
+    m_path: Assets/Scenes/GameOver.unity
+    m_guid: 950d5c376e6cf0e47a0ef5b5706bdf35
   m_HasScriptingDefines: 0
   m_ScriptingDefines: []
   m_PlayerSettingsYaml:

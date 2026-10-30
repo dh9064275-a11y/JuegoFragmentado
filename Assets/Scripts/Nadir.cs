@@ -80,11 +80,11 @@ public class Nadir : MonoBehaviour
     // Se ejecuta cuando Nadir Entra en un collider marcado como trigger
     void OnTriggerEnter2D(Collider2D other)
     {
-        // Reacciones si lo que toco tiene el tag Muerte
+        // Si cae a la zona de muerte, guarda en que nivel estaba y va al Game Over
         if (other.gameObject.tag == "Muerte")
         {
-            // Recarga la escena que esta abierta
-            SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+            GameOverController.lastLevel = SceneManager.GetActiveScene().name;
+            SceneManager.LoadScene("GameOver");
         }
     }
 }

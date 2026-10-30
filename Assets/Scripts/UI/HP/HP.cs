@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class HP : MonoBehaviour
 {
@@ -14,10 +15,17 @@ public class HP : MonoBehaviour
     }
 
 
-    public void TakeDamage(int damage) // Código para recibir daño
+   public void TakeDamage(int damage) // Código para recibir daño
     {
-        HPAmount -= damage; // Actualizamos la cantidad de HP según el daño que nos hacen aka la salud que nos quitan
-        HPBar.Instance.ChangeCurrentHP(HPAmount); // Actualizamos ese dato en la interfaz visual
+        HPAmount -= damage;
+        HPBar.Instance.ChangeCurrentHP(HPAmount);
+
+        // Si la vida llega a cero, guardamos en que nivel estabamos y vamos al Game Over
+        if (HPAmount <= 0)
+        {
+            GameOverController.lastLevel = SceneManager.GetActiveScene().name;
+            SceneManager.LoadScene("GameOver");
+        }
     }
 
 
