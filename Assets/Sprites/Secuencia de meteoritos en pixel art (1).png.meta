@@ -1,0 +1,654 @@
+fileFormatVersion: 2
+guid: 8d2719aee265d5f45b62f0181ccce6a6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4184892887699709665
+    second: Secuencia de meteoritos en pixel art (1)_0
+  - first:
+      213: 6629344545091642294
+    second: Secuencia de meteoritos en pixel art (1)_1
+  - first:
+      213: 4030737134308466144
+    second: Secuencia de meteoritos en pixel art (1)_2
+  - first:
+      213: 2869635718264993777
+    second: Secuencia de meteoritos en pixel art (1)_3
+  - first:
+      213: -9065196371096924206
+    second: Secuencia de meteoritos en pixel art (1)_4
+  - first:
+      213: 165972108787569781
+    second: Secuencia de meteoritos en pixel art (1)_5
+  - first:
+      213: 7331202810554430336
+    second: Secuencia de meteoritos en pixel art (1)_6
+  - first:
+      213: -7407385291621432861
+    second: Secuencia de meteoritos en pixel art (1)_7
+  - first:
+      213: 8310665581891032598
+    second: Secuencia de meteoritos en pixel art (1)_8
+  - first:
+      213: 7434425201946273633
+    second: Secuencia de meteoritos en pixel art (1)_9
+  - first:
+      213: -4492244732559805319
+    second: Secuencia de meteoritos en pixel art (1)_10
+  - first:
+      213: 3598666315714997182
+    second: Secuencia de meteoritos en pixel art (1)_11
+  - first:
+      213: -7285417007047177897
+    second: Secuencia de meteoritos en pixel art (1)_12
+  - first:
+      213: -6894893586580367084
+    second: Secuencia de meteoritos en pixel art (1)_13
+  - first:
+      213: 2434142551796962810
+    second: Secuencia de meteoritos en pixel art (1)_14
+  - first:
+      213: -8471957850419698745
+    second: Secuencia de meteoritos en pixel art (1)_15
+  - first:
+      213: 9088390408917527126
+    second: Secuencia de meteoritos en pixel art (1)_16
+  - first:
+      213: -628973162262505154
+    second: Secuencia de meteoritos en pixel art (1)_17
+  - first:
+      213: -7597930706302077176
+    second: Secuencia de meteoritos en pixel art (1)_18
+  - first:
+      213: 4898598375608712916
+    second: Secuencia de meteoritos en pixel art (1)_19
+  - first:
+      213: 1343212263358613617
+    second: Secuencia de meteoritos en pixel art (1)_20
+  - first:
+      213: -8047327087599472083
+    second: Secuencia de meteoritos en pixel art (1)_21
+  - first:
+      213: 1582469367240715687
+    second: Secuencia de meteoritos en pixel art (1)_22
+  - first:
+      213: 7492923431816386547
+    second: Secuencia de meteoritos en pixel art (1)_23
+  - first:
+      213: 9051163573930979134
+    second: Secuencia de meteoritos en pixel art (1)_24
+  - first:
+      213: 8950597062179908936
+    second: Secuencia de meteoritos en pixel art (1)_25
+  - first:
+      213: 3585905171430530761
+    second: Secuencia de meteoritos en pixel art (1)_26
+  - first:
+      213: -5493615132435353730
+    second: Secuencia de meteoritos en pixel art (1)_27
+  - first:
+      213: -7317360265692566353
+    second: Secuencia de meteoritos en pixel art (1)_28
+  - first:
+      213: -1014283582102497433
+    second: Secuencia de meteoritos en pixel art (1)_29
+  - first:
+      213: 3477343133385771479
+    second: Secuencia de meteoritos en pixel art (1)_30
+  - first:
+      213: 4343858893112917612
+    second: Secuencia de meteoritos en pixel art (1)_31
+  - first:
+      213: 1687666097139179795
+    second: Secuencia de meteoritos en pixel art (1)_32
+  - first:
+      213: -3714710209511643278
+    second: Secuencia de meteoritos en pixel art (1)_33
+  - first:
+      213: 4556653852164968860
+    second: Secuencia de meteoritos en pixel art (1)_34
+  - first:
+      213: -3446792347079319151
+    second: Secuencia de meteoritos en pixel art (1)_35
+  - first:
+      213: 8778087550603767239
+    second: Secuencia de meteoritos en pixel art (1)_36
+  - first:
+      213: -7063936641380213068
+    second: Secuencia de meteoritos en pixel art (1)_37
+  - first:
+      213: -867866643889482434
+    second: Secuencia de meteoritos en pixel art (1)_38
+  - first:
+      213: -766088254296405806
+    second: Secuencia de meteoritos en pixel art (1)_39
+  - first:
+      213: -4141089911005104120
+    second: Secuencia de meteoritos en pixel art (1)_40
+  - first:
+      213: -585089761284903071
+    second: Secuencia de meteoritos en pixel art (1)_41
+  - first:
+      213: 9199209507279178359
+    second: Secuencia de meteoritos en pixel art (1)_42
+  - first:
+      213: 2558154235020246038
+    second: Secuencia de meteoritos en pixel art (1)_43
+  - first:
+      213: -5331701655945003261
+    second: Secuencia de meteoritos en pixel art (1)_44
+  - first:
+      213: -2795765618962109705
+    second: Secuencia de meteoritos en pixel art (1)_45
+  - first:
+      213: -3535598522760309375
+    second: Secuencia de meteoritos en pixel art (1)_46
+  - first:
+      213: -4920018094915582233
+    second: Secuencia de meteoritos en pixel art (1)_47
+  - first:
+      213: 6230688195066609662
+    second: Secuencia de meteoritos en pixel art (1)_48
+  - first:
+      213: -906151378066552752
+    second: Secuencia de meteoritos en pixel art (1)_49
+  - first:
+      213: 5592365525673277340
+    second: Secuencia de meteoritos en pixel art (1)_50
+  - first:
+      213: -7519295876971795515
+    second: Secuencia de meteoritos en pixel art (1)_51
+  - first:
+      213: -3067710234896986061
+    second: Secuencia de meteoritos en pixel art (1)_52
+  - first:
+      213: -5058677448292802970
+    second: Secuencia de meteoritos en pixel art (1)_53
+  - first:
+      213: -1938128580580056813
+    second: Secuencia de meteoritos en pixel art (1)_54
+  - first:
+      213: -8142078687587793512
+    second: Secuencia de meteoritos en pixel art (1)_55
+  - first:
+      213: -5069610810852639382
+    second: Secuencia de meteoritos en pixel art (1)_56
+  - first:
+      213: 1167248621376028933
+    second: Secuencia de meteoritos en pixel art (1)_57
+  - first:
+      213: 6595202034298932562
+    second: Secuencia de meteoritos en pixel art (1)_58
+  - first:
+      213: 7016339991262519465
+    second: Secuencia de meteoritos en pixel art (1)_59
+  - first:
+      213: 9145630578989883587
+    second: Secuencia de meteoritos en pixel art (1)_60
+  - first:
+      213: -1568579331724719966
+    second: Secuencia de meteoritos en pixel art (1)_61
+  - first:
+      213: 1071023598075909217
+    second: Secuencia de meteoritos en pixel art (1)_62
+  - first:
+      213: -4550367692553968176
+    second: Secuencia de meteoritos en pixel art (1)_63
+  - first:
+      213: 3915301062633260992
+    second: Secuencia de meteoritos en pixel art (1)_64
+  - first:
+      213: 2918485181009742463
+    second: Secuencia de meteoritos en pixel art (1)_65
+  - first:
+      213: 6382186837982142268
+    second: Secuencia de meteoritos en pixel art (1)_66
+  - first:
+      213: -2132623259630068300
+    second: Secuencia de meteoritos en pixel art (1)_67
+  - first:
+      213: -7993152029875289068
+    second: Secuencia de meteoritos en pixel art (1)_68
+  - first:
+      213: -5823136660101301578
+    second: Secuencia de meteoritos en pixel art (1)_69
+  - first:
+      213: -1882029532642435222
+    second: Secuencia de meteoritos en pixel art (1)_70
+  - first:
+      213: 1930705738452892710
+    second: Secuencia de meteoritos en pixel art (1)_71
+  - first:
+      213: -8376996056925291759
+    second: Secuencia de meteoritos en pixel art (1)_72
+  - first:
+      213: 4807898539281649166
+    second: Secuencia de meteoritos en pixel art (1)_73
+  - first:
+      213: 3886820572089446437
+    second: Secuencia de meteoritos en pixel art (1)_74
+  - first:
+      213: 1049031120427826904
+    second: Secuencia de meteoritos en pixel art (1)_75
+  - first:
+      213: -3486136356812579901
+    second: Secuencia de meteoritos en pixel art (1)_76
+  - first:
+      213: -8490066833392824408
+    second: Secuencia de meteoritos en pixel art (1)_77
+  - first:
+      213: 4308604460451646339
+    second: Secuencia de meteoritos en pixel art (1)_78
+  - first:
+      213: 754118035780972499
+    second: Secuencia de meteoritos en pixel art (1)_79
+  - first:
+      213: 430892944112743017
+    second: Secuencia de meteoritos en pixel art (1)_80
+  - first:
+      213: 4192570191126932385
+    second: Secuencia de meteoritos en pixel art (1)_81
+  - first:
+      213: 4314267146306223385
+    second: Secuencia de meteoritos en pixel art (1)_82
+  - first:
+      213: 1318276470481992729
+    second: Secuencia de meteoritos en pixel art (1)_83
+  - first:
+      213: 2265355922067791036
+    second: Secuencia de meteoritos en pixel art (1)_84
+  - first:
+      213: -2645116664753715933
+    second: Secuencia de meteoritos en pixel art (1)_85
+  - first:
+      213: -2794737097929995044
+    second: Secuencia de meteoritos en pixel art (1)_86
+  - first:
+      213: -4066829838139080709
+    second: Secuencia de meteoritos en pixel art (1)_87
+  - first:
+      213: -623802956602919480
+    second: Secuencia de meteoritos en pixel art (1)_88
+  - first:
+      213: -8820332980849071264
+    second: Secuencia de meteoritos en pixel art (1)_89
+  - first:
+      213: 492919813398463275
+    second: Secuencia de meteoritos en pixel art (1)_90
+  - first:
+      213: 5321236229680418656
+    second: Secuencia de meteoritos en pixel art (1)_91
+  - first:
+      213: 3142220378239829569
+    second: Secuencia de meteoritos en pixel art (1)_92
+  - first:
+      213: -8244841809243692344
+    second: Secuencia de meteoritos en pixel art (1)_93
+  - first:
+      213: -1530522204076978252
+    second: Secuencia de meteoritos en pixel art (1)_94
+  - first:
+      213: -6112756100992037937
+    second: Secuencia de meteoritos en pixel art (1)_95
+  - first:
+      213: 4422326629264013895
+    second: Secuencia de meteoritos en pixel art (1)_96
+  - first:
+      213: -3915319712148548102
+    second: Secuencia de meteoritos en pixel art (1)_97
+  - first:
+      213: 7238997772773126494
+    second: Secuencia de meteoritos en pixel art (1)_98
+  - first:
+      213: 3606942653760669172
+    second: Secuencia de meteoritos en pixel art (1)_99
+  - first:
+      213: 6615183705176372756
+    second: Secuencia de meteoritos en pixel art (1)_100
+  - first:
+      213: 2786794815270068502
+    second: Secuencia de meteoritos en pixel art (1)_101
+  - first:
+      213: -6258300480250149482
+    second: Secuencia de meteoritos en pixel art (1)_102
+  - first:
+      213: 366167818359485003
+    second: Secuencia de meteoritos en pixel art (1)_103
+  - first:
+      213: -1220916038338482207
+    second: Secuencia de meteoritos en pixel art (1)_104
+  - first:
+      213: 7213720854596987165
+    second: Secuencia de meteoritos en pixel art (1)_105
+  - first:
+      213: 5491726040365276365
+    second: Secuencia de meteoritos en pixel art (1)_106
+  - first:
+      213: 2919848027688528760
+    second: Secuencia de meteoritos en pixel art (1)_107
+  - first:
+      213: -5433079059448687351
+    second: Secuencia de meteoritos en pixel art (1)_108
+  - first:
+      213: 845894411464997200
+    second: Secuencia de meteoritos en pixel art (1)_109
+  - first:
+      213: 8829955567700158248
+    second: Secuencia de meteoritos en pixel art (1)_110
+  - first:
+      213: -2464778564511161486
+    second: Secuencia de meteoritos en pixel art (1)_111
+  - first:
+      213: 7252561042777726455
+    second: Secuencia de meteoritos en pixel art (1)_112
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Secuencia de meteoritos en pixel art (1)_56
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 289
+        width: 307
+        height: 163
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6df5a5d3df15a9b0800000000000000
+      internalID: -5069610810852639382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Secuencia de meteoritos en pixel art (1)_60
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 260
+        width: 372
+        height: 214
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c064a35e8ecbee70800000000000000
+      internalID: 9145630578989883587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Secuencia de meteoritos en pixel art (1)_61
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 237
+        width: 479
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a8478298694b3ae0800000000000000
+      internalID: -1568579331724719966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Secuencia de meteoritos en pixel art (1)_63
+      rect:
+        serializedVersion: 2
+        x: 1486
+        y: 209
+        width: 543
+        height: 301
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d528e741b8d9d0c0800000000000000
+      internalID: -4550367692553968176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b7b47d2bb854a364e8441278ee8f8202
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+      - key: SpriteEditor.SliceOnImport
+        value: False
+    nameFileIdTable:
+      Secuencia de meteoritos en pixel art (1)_0: 4184892887699709665
+      Secuencia de meteoritos en pixel art (1)_1: 6629344545091642294
+      Secuencia de meteoritos en pixel art (1)_10: -4492244732559805319
+      Secuencia de meteoritos en pixel art (1)_100: 6615183705176372756
+      Secuencia de meteoritos en pixel art (1)_101: 2786794815270068502
+      Secuencia de meteoritos en pixel art (1)_102: -6258300480250149482
+      Secuencia de meteoritos en pixel art (1)_103: 366167818359485003
+      Secuencia de meteoritos en pixel art (1)_104: -1220916038338482207
+      Secuencia de meteoritos en pixel art (1)_105: 7213720854596987165
+      Secuencia de meteoritos en pixel art (1)_11: 3598666315714997182
+      Secuencia de meteoritos en pixel art (1)_12: -7285417007047177897
+      Secuencia de meteoritos en pixel art (1)_13: -6894893586580367084
+      Secuencia de meteoritos en pixel art (1)_14: 2434142551796962810
+      Secuencia de meteoritos en pixel art (1)_15: -8471957850419698745
+      Secuencia de meteoritos en pixel art (1)_16: 9088390408917527126
+      Secuencia de meteoritos en pixel art (1)_17: -628973162262505154
+      Secuencia de meteoritos en pixel art (1)_18: -7597930706302077176
+      Secuencia de meteoritos en pixel art (1)_19: 4898598375608712916
+      Secuencia de meteoritos en pixel art (1)_2: 4030737134308466144
+      Secuencia de meteoritos en pixel art (1)_20: 1343212263358613617
+      Secuencia de meteoritos en pixel art (1)_21: -8047327087599472083
+      Secuencia de meteoritos en pixel art (1)_22: 1582469367240715687
+      Secuencia de meteoritos en pixel art (1)_23: 7492923431816386547
+      Secuencia de meteoritos en pixel art (1)_24: 9051163573930979134
+      Secuencia de meteoritos en pixel art (1)_25: 8950597062179908936
+      Secuencia de meteoritos en pixel art (1)_26: 3585905171430530761
+      Secuencia de meteoritos en pixel art (1)_27: -5493615132435353730
+      Secuencia de meteoritos en pixel art (1)_28: -7317360265692566353
+      Secuencia de meteoritos en pixel art (1)_29: -1014283582102497433
+      Secuencia de meteoritos en pixel art (1)_3: 2869635718264993777
+      Secuencia de meteoritos en pixel art (1)_30: 3477343133385771479
+      Secuencia de meteoritos en pixel art (1)_31: 4343858893112917612
+      Secuencia de meteoritos en pixel art (1)_32: 1687666097139179795
+      Secuencia de meteoritos en pixel art (1)_33: -3714710209511643278
+      Secuencia de meteoritos en pixel art (1)_34: 4556653852164968860
+      Secuencia de meteoritos en pixel art (1)_35: -3446792347079319151
+      Secuencia de meteoritos en pixel art (1)_36: 8778087550603767239
+      Secuencia de meteoritos en pixel art (1)_37: -7063936641380213068
+      Secuencia de meteoritos en pixel art (1)_38: -867866643889482434
+      Secuencia de meteoritos en pixel art (1)_39: -766088254296405806
+      Secuencia de meteoritos en pixel art (1)_4: -9065196371096924206
+      Secuencia de meteoritos en pixel art (1)_40: -4141089911005104120
+      Secuencia de meteoritos en pixel art (1)_41: -585089761284903071
+      Secuencia de meteoritos en pixel art (1)_42: 9199209507279178359
+      Secuencia de meteoritos en pixel art (1)_43: 2558154235020246038
+      Secuencia de meteoritos en pixel art (1)_44: -5331701655945003261
+      Secuencia de meteoritos en pixel art (1)_45: -2795765618962109705
+      Secuencia de meteoritos en pixel art (1)_46: -3535598522760309375
+      Secuencia de meteoritos en pixel art (1)_47: -4920018094915582233
+      Secuencia de meteoritos en pixel art (1)_48: 6230688195066609662
+      Secuencia de meteoritos en pixel art (1)_49: -906151378066552752
+      Secuencia de meteoritos en pixel art (1)_5: 165972108787569781
+      Secuencia de meteoritos en pixel art (1)_50: 5592365525673277340
+      Secuencia de meteoritos en pixel art (1)_51: -7519295876971795515
+      Secuencia de meteoritos en pixel art (1)_52: -3067710234896986061
+      Secuencia de meteoritos en pixel art (1)_53: -5058677448292802970
+      Secuencia de meteoritos en pixel art (1)_54: -1938128580580056813
+      Secuencia de meteoritos en pixel art (1)_55: -8142078687587793512
+      Secuencia de meteoritos en pixel art (1)_56: -5069610810852639382
+      Secuencia de meteoritos en pixel art (1)_57: 1167248621376028933
+      Secuencia de meteoritos en pixel art (1)_58: 6595202034298932562
+      Secuencia de meteoritos en pixel art (1)_59: 7016339991262519465
+      Secuencia de meteoritos en pixel art (1)_6: 7331202810554430336
+      Secuencia de meteoritos en pixel art (1)_60: 9145630578989883587
+      Secuencia de meteoritos en pixel art (1)_61: -1568579331724719966
+      Secuencia de meteoritos en pixel art (1)_62: 1071023598075909217
+      Secuencia de meteoritos en pixel art (1)_63: -4550367692553968176
+      Secuencia de meteoritos en pixel art (1)_64: 3915301062633260992
+      Secuencia de meteoritos en pixel art (1)_65: 2918485181009742463
+      Secuencia de meteoritos en pixel art (1)_66: 6382186837982142268
+      Secuencia de meteoritos en pixel art (1)_67: -2132623259630068300
+      Secuencia de meteoritos en pixel art (1)_68: -7993152029875289068
+      Secuencia de meteoritos en pixel art (1)_69: -5823136660101301578
+      Secuencia de meteoritos en pixel art (1)_7: -7407385291621432861
+      Secuencia de meteoritos en pixel art (1)_70: -1882029532642435222
+      Secuencia de meteoritos en pixel art (1)_71: 1930705738452892710
+      Secuencia de meteoritos en pixel art (1)_72: -8376996056925291759
+      Secuencia de meteoritos en pixel art (1)_73: 4807898539281649166
+      Secuencia de meteoritos en pixel art (1)_74: 3886820572089446437
+      Secuencia de meteoritos en pixel art (1)_75: 1049031120427826904
+      Secuencia de meteoritos en pixel art (1)_76: -3486136356812579901
+      Secuencia de meteoritos en pixel art (1)_77: -8490066833392824408
+      Secuencia de meteoritos en pixel art (1)_78: 4308604460451646339
+      Secuencia de meteoritos en pixel art (1)_79: 754118035780972499
+      Secuencia de meteoritos en pixel art (1)_8: 8310665581891032598
+      Secuencia de meteoritos en pixel art (1)_80: 430892944112743017
+      Secuencia de meteoritos en pixel art (1)_81: 4192570191126932385
+      Secuencia de meteoritos en pixel art (1)_82: 4314267146306223385
+      Secuencia de meteoritos en pixel art (1)_83: 1318276470481992729
+      Secuencia de meteoritos en pixel art (1)_84: 2265355922067791036
+      Secuencia de meteoritos en pixel art (1)_85: -2645116664753715933
+      Secuencia de meteoritos en pixel art (1)_86: -2794737097929995044
+      Secuencia de meteoritos en pixel art (1)_87: -4066829838139080709
+      Secuencia de meteoritos en pixel art (1)_88: -623802956602919480
+      Secuencia de meteoritos en pixel art (1)_89: -8820332980849071264
+      Secuencia de meteoritos en pixel art (1)_9: 7434425201946273633
+      Secuencia de meteoritos en pixel art (1)_90: 492919813398463275
+      Secuencia de meteoritos en pixel art (1)_91: 5321236229680418656
+      Secuencia de meteoritos en pixel art (1)_92: 3142220378239829569
+      Secuencia de meteoritos en pixel art (1)_93: -8244841809243692344
+      Secuencia de meteoritos en pixel art (1)_94: -1530522204076978252
+      Secuencia de meteoritos en pixel art (1)_95: -6112756100992037937
+      Secuencia de meteoritos en pixel art (1)_96: 4422326629264013895
+      Secuencia de meteoritos en pixel art (1)_97: -3915319712148548102
+      Secuencia de meteoritos en pixel art (1)_98: 7238997772773126494
+      Secuencia de meteoritos en pixel art (1)_99: 3606942653760669172
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
