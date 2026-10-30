@@ -37,6 +37,9 @@ MonoBehaviour:
   - m_enabled: 1
     m_path: Assets/Scenes/GameOver.unity
     m_guid: 950d5c376e6cf0e47a0ef5b5706bdf35
+  - m_enabled: 1
+    m_path: Assets/Scenes/Victory.unity
+    m_guid: bf36a0698e3cf354c988014bb69c836a
   m_HasScriptingDefines: 0
   m_ScriptingDefines: []
   m_PlayerSettingsYaml:

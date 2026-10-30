@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class BossHP : MonoBehaviour
 {
@@ -16,10 +17,10 @@ public class BossHP : MonoBehaviour
             SoundManager.instance.PlaySFX(hurtSound);
         }
 
-        // Sin vida: el jefe desaparece
+        // Sin vida: gano Nadir, vamos a la pantalla de victoria
         if (HPAmount <= 0)
         {
-            Destroy(gameObject);
+            SceneManager.LoadScene("Victory");
         }
     }
 }
