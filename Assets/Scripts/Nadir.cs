@@ -9,6 +9,13 @@ public class Nadir : MonoBehaviour
     private Animator animator; // Agregamos variable Animator
     private SpriteRenderer renderer;
 
+    // Poder del doble salto: se activa al tomar la Monster.
+    // Es static para que se mantenga al cambiar de escena
+    public static bool hasDoubleJump = false;
+
+    // Si todavia le queda el segundo salto en el aire
+    private bool canDoubleJump;
+
     // Variables para fijar limites
     [SerializeField] private float leftLimit;
     [SerializeField] private float rightLimit;
@@ -18,9 +25,16 @@ public class Nadir : MonoBehaviour
 
     void Start()
     {
+        
         rb = GetComponent<Rigidbody2D>();
         animator = GetComponent <Animator>();
         renderer = GetComponent<SpriteRenderer>();
+
+        // Al empezar un nivel Nadir pierde el poder, salvo en el del jefe:
+        if (SceneManager.GetActiveScene().name != "EnfrentamientoJefe")
+        {
+            hasDoubleJump = false;
+        }
     }
 
 
@@ -33,14 +47,29 @@ public class Nadir : MonoBehaviour
         // Lo desplaza en X. deltaTime hace que la velocidad no dependa de los FPS
         rb.transform.Translate(new Vector2(horizontal, 0) * Time.deltaTime * speed);
 
-        // Salta solo si apretas espacio Y ademas esta pisando el suelo
-        if (Input.GetKeyDown(KeyCode.Space) && GroundCollider.isGrounded == true)
+                // Cada vez que toca el suelo recupera el segundo salto
+        if (GroundCollider.isGrounded == true)
         {
-            // Empujon instantaneo hacia arriba
-            rb.AddForce(new Vector2(0, JumpForce), ForceMode2D.Impulse);
+            canDoubleJump = true;
+        }
 
-            // Sonido del salto
-            SoundManager.instance.PlaySFX(SoundManager.instance.jump);
+        if (Input.GetKeyDown(KeyCode.Space))
+        {
+            // Salto normal: desde el suelo
+            if (GroundCollider.isGrounded == true)
+            {
+                rb.AddForce(new Vector2(0, JumpForce), ForceMode2D.Impulse);
+                SoundManager.instance.PlaySFX(SoundManager.instance.jump);
+            }
+            // Segundo salto: en el aire, solo si tiene el poder y no lo uso
+            else if (hasDoubleJump == true && canDoubleJump == true)
+            {
+                // Frena la caida antes de empujar, asi el segundo salto rinde igual que el primero
+                rb.linearVelocity = new Vector2(rb.linearVelocity.x, 0);
+                rb.AddForce(new Vector2(0, JumpForce), ForceMode2D.Impulse);
+                SoundManager.instance.PlaySFX(SoundManager.instance.jump);
+                canDoubleJump = false;
+            }
         }
 
         animator.SetFloat("MovX", Mathf.Abs(horizontal));

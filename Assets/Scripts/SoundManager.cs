@@ -18,6 +18,7 @@ public class SoundManager : MonoBehaviour
     public AudioClip enemyDeath;
     public AudioClip heal;
     public AudioClip key;
+    public AudioClip monster;
 
     void Awake()
     {

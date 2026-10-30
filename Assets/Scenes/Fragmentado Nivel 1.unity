@@ -9805,6 +9805,7 @@ MonoBehaviour:
   enemyDeath: {fileID: 8300000, guid: 0c73cd71ce43d66458f55ce7c7c4a0b3, type: 3}
   heal: {fileID: 8300000, guid: 4fc7702dc2fa298408b61c3904833e2a, type: 3}
   key: {fileID: 8300000, guid: 3f8c77b59fcac9b459c429d2cb7b552b, type: 3}
+  monster: {fileID: 8300000, guid: ea972ddafb311304991c3e8252fe1c54, type: 3}
 --- !u!4 &1517666369
 Transform:
   m_ObjectHideFlags: 0
