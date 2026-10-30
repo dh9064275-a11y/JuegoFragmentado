@@ -5,28 +5,26 @@ using UnityEngine;
 
 public class AIChase : MonoBehaviour
 {
-    public GameObject target; //Acá ponen el personaje que quieren que sea perseguido, en el caso de Lady Gaga, a Gaga... el resto pone al propio jugador =)
-    [SerializeField] private float speed; //La velocidad que va a tener el npc que nos va a perseguir
-    //No se olviden de asignar los datos en el inspector!!
+    public GameObject target;
+    [SerializeField] private float speed;
     private Rigidbody2D rb;
-    private float distance;
-
 
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
     }
 
-
-    void Update()
+    void FixedUpdate()
     {
-        distance = Vector2.Distance(transform.position, target.transform.position); //Acá setteamos la variable distance
+        if (target == null) return;
+
+        // Calculamos la dirección exacta hacia el jugador (X e Y)
         Vector2 direction = target.transform.position - transform.position;
+
+        // Normalizamos para que la velocidad sea constante en cualquier dirección
         direction.Normalize();
 
-
-        rb.transform.position = Vector2.MoveTowards(this.rb.transform.position, target.transform.position, speed * Time.deltaTime);
-
-
+        // Aplicamos la velocidad física para que vuele hacia el objetivo
+        rb.linearVelocity = direction * speed;
     }
 }
