@@ -8,6 +8,7 @@ TagManager:
   - Muerte
   - Enemy Weak Point
   - Enemy
+  - BossWeakPoint
   layers:
   - Default
   - TransparentFX
