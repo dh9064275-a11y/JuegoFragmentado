@@ -112,4 +112,4 @@ InitTestScene*.unity*
 
 # Carpetas que Unity genera en el build y no hay que subir
 *_BurstDebugInformation_DoNotShip/
-*_BackUpThisFolder_ButDontShipItWithYourGame/S
+*_BackUpThisFolder_ButDontShipItWithYourGame/
