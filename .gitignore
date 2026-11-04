@@ -15,7 +15,6 @@
 /[Tt]emp/
 /[Oo]bj/
 /[Bb]uild/
-/[Bb]uilds/
 /[Ll]ogs/
 /[Uu]ser[Ss]ettings/
 *.log
@@ -109,3 +108,8 @@ InitTestScene*.unity*
 
 /Web/
 /Data/
+
+
+# Carpetas que Unity genera en el build y no hay que subir
+*_BurstDebugInformation_DoNotShip/
+*_BackUpThisFolder_ButDontShipItWithYourGame/S

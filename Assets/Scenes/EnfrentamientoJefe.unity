@@ -6454,6 +6454,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BossHP
   HPAmount: 20
+  MaxHP: 20
   hurtSound: {fileID: 8300000, guid: a9185822fcfff41408932d0ecc8c9a3d, type: 3}
 --- !u!1 &851316891
 GameObject:
@@ -7649,8 +7650,8 @@ MonoBehaviour:
   smooth: 0.5
   offset: {x: 0, y: 0, z: -10}
   leftLimit: -4
-  rightLimit: 31
-  bottomLimit: -14
+  rightLimit: 11.5
+  bottomLimit: -8
   topLimit: 12
 --- !u!114 &1539052473
 MonoBehaviour:
