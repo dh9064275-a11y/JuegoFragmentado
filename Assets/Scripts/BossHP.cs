@@ -10,13 +10,19 @@ public class BossHP : MonoBehaviour
     private void Start() // NUEVO
     {
         HPAmount = MaxHP;
-        BossHPBar.Instance.InitializeHPBar(HPAmount);
+        if (BossHPBar.Instance != null)
+        {
+            BossHPBar.Instance.InitializeHPBar(HPAmount);
+        }
     }
 
     public void TakeDamage(int damage)
     {
         HPAmount -= damage;
-        BossHPBar.Instance.ChangeCurrentHP(HPAmount); // NUEVO: baja la barra
+        if (BossHPBar.Instance != null)
+        {
+            BossHPBar.Instance.ChangeCurrentHP(HPAmount);
+        } // NUEVO: baja la barra
 
         // Suena cada vez que recibe un golpe
         if (hurtSound != null)
