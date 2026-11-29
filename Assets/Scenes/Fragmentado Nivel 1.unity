@@ -23567,6 +23567,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ControlCinematica
   videoPlayer: {fileID: 2006547074}
   nadir: {fileID: 1366093796}
+  hpBar: {fileID: 540429279}
 --- !u!328 &2006547074
 VideoPlayer:
   m_ObjectHideFlags: 0

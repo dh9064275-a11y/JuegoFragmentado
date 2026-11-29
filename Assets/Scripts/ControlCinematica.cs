@@ -7,6 +7,7 @@ public class ControlCinematica : MonoBehaviour
     [Header("Referencias")]
     [SerializeField] private VideoPlayer videoPlayer;
     [SerializeField] private Nadir nadir;
+    [SerializeField] private GameObject hpBar;
 
     private Rigidbody2D rb;
 
@@ -25,6 +26,7 @@ public class ControlCinematica : MonoBehaviour
             videoPlayer.enabled = false;
 
             nadir.enabled = true;
+            hpBar.SetActive(true);
             rb.simulated = true;
 
             Debug.Log("Cinematica ya reproducida. Comienza el nivel.");
@@ -38,6 +40,7 @@ public class ControlCinematica : MonoBehaviour
         nadir.enabled = false;
         rb.linearVelocity = Vector2.zero;
         rb.simulated = false;
+        hpBar.SetActive(false);
 
         // Prepara el video
         videoPlayer.targetCameraAlpha = 1f;
