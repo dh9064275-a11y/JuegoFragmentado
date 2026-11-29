@@ -1,8 +1,11 @@
 using UnityEngine;
 
+
 public class Llave : MonoBehaviour
 {
     public GameObject puerta;  //Se crea una variable publica para que se pueda referenciar el objeto Door.
+
+    [SerializeField] private ParticleSystem particles;
 
     private void OnTriggerEnter2D(Collider2D collision) //Metodo que se ejecuta cuando un objeto toque el area de uno de tipo trigger.
     {
@@ -20,6 +23,7 @@ public class Llave : MonoBehaviour
 
             // Sonido de agarrar la llave
             SoundManager.instance.PlaySFX(SoundManager.instance.key);
+            particles.Play();
         }
     }
 }
