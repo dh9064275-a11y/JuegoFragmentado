@@ -33,6 +33,8 @@ Diseño y Desarrollo de Videojuegos II — UCES 2026.
   https://jogzfon.itch.io/dark-portal
 - Lata Monster: sprite pixel art hecho por el equipo
 - Barra de vida: "Health UI Pixel Pack" — Art by Ascendancy Arcade LLC
+- Barra de vida del jefe: "Health Bars and UI [Complete Pack]" — Lone_Ghost · uso libre, crédito apreciado
+  https://lone-ghost.itch.io/health-bars-and-ui
 - Ítem de vida: "2D Pickups" — fightswithbears
   https://fightswithbears.itch.io/
 - Interfaz (botones y paneles): "Dark ARPG UI" — vault13dweller · CC-BY 4.0
