@@ -66,6 +66,7 @@ public class ControlCinematica : MonoBehaviour
         // Reactiva a Nadir
         rb.simulated = true;
         nadir.enabled = true;
+        hpBar.SetActive(true);
 
         videoPlayer.loopPointReached -= FinalizarCinematica;
 
