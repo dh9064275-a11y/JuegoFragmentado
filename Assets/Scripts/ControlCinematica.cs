@@ -46,6 +46,9 @@ public class ControlCinematica : MonoBehaviour
         // Detecta cuando termina
         videoPlayer.loopPointReached += FinalizarCinematica;
 
+        // En la web solo se pueden reproducir videos por URL: 
+        videoPlayer.url = System.IO.Path.Combine(Application.streamingAssetsPath, "CinematicaInicio.mp4");
+
         // Reproduce la cinematica
         videoPlayer.Play();
     }
